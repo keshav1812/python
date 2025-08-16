@@ -1,4 +1,4 @@
-i = input("enter a sentence: ")
+i = input("enter a word: ")
 vowel = "aeiouAEIOU"
 count = 0
 for j in i:
